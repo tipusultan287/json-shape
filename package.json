@@ -1,0 +1,36 @@
+{
+  "name": "@tipusultan287/json-shape",
+  "version": "0.1.0",
+  "description": "Turn JSON samples into readable TypeScript types, JSON Schema, or Markdown documentation tables.",
+  "type": "module",
+  "bin": {
+    "json-shape": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "json",
+    "typescript",
+    "schema",
+    "api",
+    "documentation"
+  ],
+  "author": "tipusultan287",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
